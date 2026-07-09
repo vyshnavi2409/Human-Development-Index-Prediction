@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Predict HDI</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>HDI Predictor</h2>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+
+<li><a href="/Prediction">Predict</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h1>Predict Human Development Index</h1>
+
+<form action="/predict" method="POST">
+
+<label>Life Expectancy</label>
+
+<input
+type="number"
+step="any"
+name="life"
+placeholder="50 - 89"
+required>
+
+<label>Mean Years of Schooling</label>
+
+<input
+type="number"
+step="any"
+name="school"
+placeholder="Enter Mean Years"
+required>
+
+<label>Expected Years of Schooling</label>
+
+<input
+type="number"
+step="any"
+name="expected"
+placeholder="Enter Expected Years"
+required>
+
+<label>Gross National Income (GNI)</label>
+
+<input
+type="number"
+step="any"
+name="gni"
+placeholder="Enter GNI"
+required>
+
+<button type="submit">
+Predict HDI
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

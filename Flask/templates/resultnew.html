@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>HDI Predictor</h2>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+
+<li><a href="/Prediction">Predict Again</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h1>Prediction Result</h1>
+
+<div class="result">
+
+{{ prediction_text }}
+
+</div>
+
+<br>
+
+<a href="/Prediction">
+
+<button type="button">
+
+Predict Again
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>
